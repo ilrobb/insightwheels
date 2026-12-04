@@ -3,6 +3,8 @@ insightwheels-sviluppo/
 
 # Note private per Claude Code
 CLAUDE.local.md
+DOMANDE.md
+.claude/settings.local.json
 
 # Java / Maven
 target/
@@ -28,3 +30,6 @@ application-local.properties
 # Sistema
 .DS_Store
 Thumbs.db
+
+# Risposte di esempio salvate dalle API (solo locale)
+api-samples/

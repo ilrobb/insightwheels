@@ -1,0 +1,11 @@
+# Copia questo file come "application-local.properties" (nella stessa cartella) e inserisci i tuoi valori.
+# application-local.properties è escluso da git: i segreti restano solo sul tuo PC.
+
+# --- Database PostgreSQL ---
+spring.datasource.password=LA_TUA_PASSWORD_POSTGRES
+
+# --- API-Sports (dati anagrafici F1, chiave gratuita da https://dashboard.api-football.com) ---
+f1.api-sports.key=LA_TUA_CHIAVE
+
+# --- Email newsletter (password per app Gmail) ---
+# spring.mail.password=LA_TUA_PASSWORD_APP
