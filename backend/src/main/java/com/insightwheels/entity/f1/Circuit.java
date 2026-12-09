@@ -47,4 +47,37 @@ public class Circuit {
 
     @Column(name = "image_url", length = 500)
     private String imageUrl;
+
+    // --- Da RaceHooks ---
+
+    // race (permanente), street (cittadino), road (stradale)
+    @Column(name = "type", length = 20)
+    private String type;
+
+    // clockwise, anti-clockwise
+    @Column(name = "direction", length = 20)
+    private String direction;
+
+    // --- Da API-Sports ---
+
+    @Column(name = "capacity")
+    private Integer capacity;
+
+    @Column(name = "opened_year")
+    private Integer openedYear;
+
+    // Anno del primo GP di F1 corso qui
+    @Column(name = "first_grand_prix")
+    private Integer firstGrandPrix;
+
+    // Record sul giro: tempo in millisecondi ("1:19.813" -> 79813)
+    @Column(name = "lap_record_ms")
+    private Integer lapRecordMs;
+
+    // Testo e non @ManyToOne: il pilota del record può non essere nel nostro DB
+    @Column(name = "lap_record_driver", length = 100)
+    private String lapRecordDriver;
+
+    @Column(name = "lap_record_year")
+    private Integer lapRecordYear;
 }

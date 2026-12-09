@@ -16,3 +16,5 @@ f1.api-sports.key=LA_TUA_CHIAVE
 # spring.mail.password=LA_TUA_PASSWORD_APP
 # spring.mail.properties.mail.smtp.auth=true
 # spring.mail.properties.mail.smtp.starttls.enable=true
+
+insightwheels.racehooks.base-url=https://api.racehooks.io/v1/historical

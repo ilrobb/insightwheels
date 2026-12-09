@@ -1,5 +1,6 @@
 package com.insightwheels.entity.f1;
 
+import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.LocalTime;
 
@@ -41,4 +42,11 @@ public class Race {
     // Orario di partenza UTC: può mancare
     @Column(name = "race_time")
     private LocalTime raceTime;
+
+    // Giri previsti della gara (quelli fatti da ogni pilota sono in RaceResult.laps)
+    @Column(name = "laps")
+    private Integer laps;
+
+    @Column(name = "distance_km", precision = 7, scale = 3)
+    private BigDecimal distanceKm;
 }

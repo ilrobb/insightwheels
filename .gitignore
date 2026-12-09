@@ -33,3 +33,4 @@ Thumbs.db
 
 # Risposte di esempio salvate dalle API (solo locale)
 api-samples/
+backend/src/main/resources/application-local.properties.example
