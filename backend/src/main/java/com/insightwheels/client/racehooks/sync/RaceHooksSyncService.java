@@ -37,9 +37,11 @@ public class RaceHooksSyncService {
     /**
      * Calendario di una stagione: circuiti, Gran Premi e gare.
      * Tutto in una transazione: se qualcosa va storto non resta un calendario a metà.
+     *
+     * @return quante gare ha salvato (il job lo scrive in job_log.rows_processed)
      */
     @Transactional
-    public void syncSeason(int season) {
+    public int syncSeason(int season) {
         // 1. Scarico il calendario da RaceHooks
         SeasonResponse response = raceHooksClient.getSeason(season);
         List<RaceDTO> races = response.rhData().raceTable().races();
@@ -52,6 +54,7 @@ public class RaceHooksSyncService {
         }
 
         log.info("Calendario {} sincronizzato: {} gare", season, races.size());
+        return races.size();
     }
 
     // ---------------------------------------------------------------------
