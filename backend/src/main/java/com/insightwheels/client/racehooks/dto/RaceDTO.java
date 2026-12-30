@@ -2,6 +2,7 @@ package com.insightwheels.client.racehooks.dto;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.List;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
@@ -16,7 +17,8 @@ public record RaceDTO(
         @JsonProperty("laps") Integer laps,
         @JsonProperty("distanceKm") BigDecimal distanceKm,
         @JsonProperty("qualifyingFormat") String qualifyingFormat,
-        @JsonProperty("Circuit") CircuitDTO circuit
+        @JsonProperty("Circuit") CircuitDTO circuit,
+        @JsonProperty("Results") List<ResultDTO> results
 ) {
 
 }

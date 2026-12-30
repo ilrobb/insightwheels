@@ -20,5 +20,12 @@ public class RaceHooksClient {
             .uri("/{season}/races?limit=100", season)
             .retrieve()
             .body(SeasonResponse.class);
-}
+    }
+
+    public SeasonResponse getResults(int season, int round) {
+        return restClient.get()
+                .uri("/{season}/{round}/results", season, round)
+                .retrieve()
+                .body(SeasonResponse.class);
+    }
 }
